@@ -1,0 +1,14 @@
+section{
+    background-color: rgb(243,242,237);
+}
+.mainroom{
+    margin-top: 100px ;
+}
+.btn1{
+    color: darkgoldenrod;
+    font-weight: bold;
+    font-size: large;
+    border: none;
+    border-radius: 8px;
+    background-color: inherit;
+}

@@ -1,0 +1,31 @@
+.btn1{
+    width: 100%;
+    background-color: inherit;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    color: darkgoldenrod;
+    font-weight: bold;
+}
+.hotelpage{
+    background-color: rgb(39,95,73);
+
+}
+.list{
+    margin-top: 100px;
+}
+.viewhotel a{
+    text-decoration: none;
+    font-size: large;
+}
+.abouthotel{
+    background-color: rgb(243,242,237);
+}
+.biltmore, .Courtyard, .Radisson{
+    justify-content: space-between;
+   
+}
+.line{
+    border-width: 5px;
+    color:rgb(24,62,48);
+}

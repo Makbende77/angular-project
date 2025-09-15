@@ -1,0 +1,64 @@
+.info{
+    padding: 15px;
+    
+}
+.main-img{
+    width: 100%;
+    overflow: hidden;
+    height: 700px;
+}
+
+.btn1{
+    width: 100%;
+    background-color: inherit;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    color: darkgoldenrod;
+    font-weight: bold;
+    font-size: large;
+}
+.card{
+    width: 100%;
+
+}
+.roomcard{
+    overflow: hidden;
+}
+.roomcard p{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.home{
+    background-color: rgb(24,62,48);
+}
+.roomimg{
+
+    width: 100%;
+}
+hr{
+    color: whitesmoke;
+    border-width: 7px;
+}
+.offers{
+    background-color: rgb(243,242,237);
+
+}
+.box{
+    width: 100%;
+    padding: 20px;
+    justify-content: space-around;
+}
+.innerbox{
+    width: 40%;
+}
+.innerbox p{
+    font-weight: bold;
+    font-size: large;
+}
+.line{
+    border-width: 5px;
+    color:rgb(24,62,48);
+}
+

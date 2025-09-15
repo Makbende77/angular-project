@@ -1,0 +1,42 @@
+.btn1{
+    width: 100%;
+    background-color: inherit;
+    text-align: center;
+    border: 2px solid gold;
+    border-radius: 8px;
+    color:whitesmoke;
+    font-weight: bold;
+    font-size: 25px;
+}
+.card1{
+    background-color: rgb(50, 123, 94);
+    color:rgb(232, 213, 166);
+    font-weight: bold;
+    border-radius: 15px;
+    border: 2px solid green;
+    box-shadow: 0 1px 2px 2px;
+    overflow: hidden;
+}
+.rooms{
+    background-color: rgb(243,242,237);
+}
+.card-footer {
+    background-color: rgb(243,242,237);
+}
+.card-footer a{
+    text-decoration: none;
+    color: goldenrod;
+}
+.roomcard{
+    overflow: hidden;
+    padding: 10px;
+}
+.imgroom{
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+#select{
+    border-color: rgb(39,95,73) !important;
+    outline-color: none !important;
+}

@@ -1,0 +1,39 @@
+<app-navbar></app-navbar>
+
+<section class="container  mb-5 mainroom">
+    <div class="row gy-4 gx-4">
+            <div class="col-8 " *ngFor="let data of room">
+                <div class="card card1">
+                    <div class="card-body roomcard">
+                        <img class="imgroom" [src]="data.images[0].source"  width="100%">
+                        <h4>{{data.name}}</h4>
+                        <h4>Price per night -$ {{data.pricePerNight}} </h4>
+                        <h5>Maximum Guests - {{data.maximumGuests}}</h5>
+                    </div>
+                    <div class="card-footer">
+                        <form #form="ngForm" (ngSubmit)="Booking(data.id, form.value)" >
+                            <label>Check-in date</label>
+                            <input type="datetime-local" ngModel name="checkIn" class="form-control" required #checkIn="ngModel">
+                            <div class="text-danger" *ngIf="checkIn.invalid && checkIn.touched">Check-in date is required</div><br>
+                            <label>Check-out date</label>
+                            <input type="datetime-local" ngModel name="checkOut" class="form-control" required #checkOut="ngModel">
+                            <div class="text-danger" *ngIf="checkOut.invalid && checkOut.touched">Check-out date is required</div><br>
+                            <input type="text" ngModel name="fullName" placeholder="Enter your name" class="form-control" required #fullName="ngModel">
+                            <div class="text-danger" *ngIf="fullName.invalid && fullName.touched">Full name is required</div><br>
+                            <input type="number" ngModel name="phoneNumber" placeholder="Enter your phone number" class="form-control"
+                            required minlength="9" #phoneNumber="ngModel">
+                            <div class="text-danger" *ngIf="phoneNumber.invalid && phoneNumber.touched">Phone number is required (min 9 digits)</div><br>
+                            <button class="btn1" type="submit" [disabled]="form.invalid">Book</button>
+
+                        </form>
+                        
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+</section>
+
+<app-footer></app-footer>

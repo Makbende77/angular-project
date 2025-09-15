@@ -1,0 +1,14 @@
+footer{
+    background-color:rgb(24,62,48);
+    font-weight: bold;
+    color: whitesmoke;
+    padding: 20px;
+    height: 500px;
+    align-items: center;
+
+
+}
+.ending{
+    margin-left: 400px;
+    margin-top: 150px;
+}

@@ -1,0 +1,103 @@
+<app-navbar></app-navbar>
+
+<section class="hotelpage p-4">
+
+    <section class="hotels mt-5 p-5">
+        <div class="container info">
+            <div class="row gy-3">
+                <div class="col-md-4 col-12 " *ngFor="let hotel of Hotels">
+                    <div class="card">
+                        <div class="card-body">
+                            <img [src]="hotel.featuredImage" width="100%">
+                            <h4>{{hotel.name}}</h4>
+                            <h4>{{hotel.city}}</h4>
+                            <h5>{{hotel.address}}</h5>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn1" type="button" (click)="viewrooms()">View rooms</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</section>
+
+<section class="abouthotel w-100">
+    <div class=" d-flex p-2 biltmore">
+        <div class="p-3 w-100">
+            <h2>The Biltmore Hotel Tbilisi</h2>
+            <img src="/3.jpg" width="100%">
+        </div>
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Highlights</h4>
+            <p>350 meters to Shota Rustaveli Avenue</p>
+            <p>Great for activities</p>
+            <p>Excellent room comfort & quality</p>
+
+        </div>
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Facilities</h4>
+            <p>Beach</p>
+            <p>spa</p>
+            <p>Free Wi-Fi</p>
+            <p>Front desk [24-hour]</p>
+
+        </div>
+
+
+    </div>
+
+    <hr class="line">
+    <div class=" d-flex p-2 Courtyard">
+
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Brasserie Freedom Restaurant and Bar</h4>
+            <p>Enjoy International cuisine and unparalleled views of Freedom Square from our signature family friendly
+                hotel restaurant in central Tbilisi. Our location is perfect to enjoy innovative fare with a Georgian
+                wine or a cocktail from our modern bar.
+            </p>
+        </div>
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Fitness Center</h4>
+            <p>We invite you to work out in our well-equipped hotel gym, which is open 24/7.</p>
+        </div>
+        <div class="p-3 w-100">
+            <h2>Courtyard by Marriott Tbilisi</h2>
+            <img src="/14.jpg" width="100%">
+        </div>
+
+    </div>
+    <hr class="line">
+    <div class=" d-flex p-2 Radisson">
+        <div class="p-3 w-100">
+            <h2>Radisson Blu Iveria Hotel Tbilisi</h2>
+            <img src="/20.jpg" width="100%">
+        </div>
+
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Get the celebrity treatment with world-class service at Radisson Blu Iveria Hotel</h4>
+            <p>All modern rooms at Radisson Blu Iveria Hotel come with free WiFi, a flat-screen TV with cable channels,
+                hot drinks facilities and a free bottle of water. All units are carpeted and feature an individual
+                climate control, as well as a mini-bar. Private bathrooms include bath or shower and provide guests with
+                free toiletries and a hair dryer.
+            </p>
+        </div>
+        <div class="p-3 ms-5  mt-5 w-75">
+            <h4>Most popular facilities</h4>
+            <p>2 swimming pools</p>
+            <p>Free Wifi</p>
+            <p>Tea/Coffee Maker in All Rooms</p>
+            <p>Family rooms</p>
+            <p>Airport shuttle</p>
+            <p>Free parking</p>
+            <p>Spa</p>
+        </div>
+
+
+    </div>
+    <hr class="line">
+</section>
+
+<app-footer></app-footer>

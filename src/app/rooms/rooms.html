@@ -1,0 +1,47 @@
+<app-navbar></app-navbar>
+
+<section class="mt-5 p-5 rooms">
+    <div class="container mt-5 info">
+        <div class="row mb-3">
+            <div class="col-md-4 col-12">
+                <form>
+                    <select class="form-select" #categ (change)="getFiltered(categ.value)" id="select">
+                        <option selected disabled>Select room's type</option>
+                        <option *ngFor="let type of Filter"[value]="type.id">{{type.name}}</option>
+                    </select>
+                </form>
+
+            </div>
+            <div class="col-md-4 col-12">
+                <label for="priceRange" class="form-label">Price: {{ priceFrom }} - {{ priceTo }}</label>
+                <input type="range" id="priceRangeFrom" class="form-range" min="0" max="2000"
+                step="50" [(ngModel)]="priceFrom" name="priceFrom" (change)="filterByPrice()">
+
+                <input type="range" id="priceRangeTo" class="form-range" min="0" max="2000" step="50"
+                [(ngModel)]="priceTo" name="priceTo" (change)="filterByPrice()">
+            </div>
+        </div>
+        
+        <div class="row gy-4 gx-4">
+            <div class="col-md-4 col-12 " *ngFor="let data of Rooms">
+                <div class="card card1">
+                    <div class="card-body roomcard">
+                        <img class="imgroom" [src]="data.images[0].source">
+                        <h4>{{data.name}}</h4>
+                        <h4>Price per night -$ {{data.pricePerNight}} </h4>
+                        <h5>Maximum Guests - {{data.maximumGuests}}</h5>
+                    </div>
+                    <div class="card-footer">
+                        <a [routerLink]="'/room/'+data.id">View</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<app-footer></app-footer>
